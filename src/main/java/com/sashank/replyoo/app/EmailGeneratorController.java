@@ -12,7 +12,7 @@ import org.springframework.web.bind.annotation.*;
 //@AllArgsConstructor
 public class EmailGeneratorController {
 //    @Autowired
-    private final EmailGeneratorService emailgeneratorservice;
+    private final  EmailGeneratorService emailgeneratorservice;
 
     @PostMapping("/generate")
     public ResponseEntity<String> generateEmail(@RequestBody EmailRequest emailRequest){
